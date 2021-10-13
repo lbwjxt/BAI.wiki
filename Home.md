@@ -1,0 +1,9 @@
+Welcome to the BAI wiki!
+
+Name | Title | Role |  Power | Interest | Requirement
+-------|--------|---------|---------|---------|---------|
+Vera Jones  | Manager of finance department | Developer | H | L | 1.Took charge of the formulation of the company's financial strategy, financial management and internal control, and completed the company's financial plan; 2.Establish and improve the financial management system, and control the daily management, annual budget and fund operation of the financial department; 3. Organized, planned and managed the company's tax revenue.|
+Selina Cooper | Executive director | Developer | H | H | Responsible for researching business circle, developing members, establishing members' archives, receiving members' letters and visits, handling and replying members' complaints, and providing bulk customer service |
+Susan Miler | Director of operations department | Developer | L | H | 1. Responsible for formulating the company's business rules and regulations, systematically planning the annual work plan, formulating standardized and standardized work procedures, and supervising the implementation after approval by the general manager. 2. Responsible for providing data support and special research reports for major decision-making issues. To be responsible for the regular business analysis and forecast report for the company. |
+Alicia Scott | CEO | Sponsor | H | H | Have the right to decide everything. |
+Mona Hall | Director of Marketing Department | Developer | L | H | Determine the demand, competitors and potential customers for the company's products and services, and develop pricing strategies to maximize company profits and customer satisfaction. Supervise product development and develop new products or services according to customer requirements. |
